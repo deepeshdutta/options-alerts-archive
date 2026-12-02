@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-04",
+  "runs": {
+    "1530": {
+      "individual": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": null,
+      "news": []
+    },
+    "2145": {
+      "individual": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": null,
+      "news": []
+    }
+  },
+  "gaps": [
+    {
+      "run": "1530",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "1530",
+      "issue": "no watchlist data for roth"
+    },
+    {
+      "run": "1530",
+      "issue": "market missing"
+    },
+    {
+      "run": "1530",
+      "issue": "news missing"
+    },
+    {
+      "run": "1530",
+      "issue": "no sources found for run"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for roth"
+    },
+    {
+      "run": "2145",
+      "issue": "market missing"
+    },
+    {
+      "run": "2145",
+      "issue": "news missing"
+    },
+    {
+      "run": "2145",
+      "issue": "no sources found for run"
+    }
+  ]
+}

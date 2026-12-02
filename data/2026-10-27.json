@@ -1,0 +1,544 @@
+{
+  "date": "2026-10-27",
+  "runs": {
+    "1530": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "BITU",
+            "expiry": "2026-11-20",
+            "strike": 24.0,
+            "type": "call",
+            "contracts": 1,
+            "premium": 44.96,
+            "cost_to_close": 1,
+            "profit": 43.96,
+            "pct_captured": 0.98,
+            "dte": 24,
+            "flags": [],
+            "opened": "2026-09-04"
+          },
+          {
+            "underlying": "NOK",
+            "expiry": "2026-10-30",
+            "strike": 9.0,
+            "type": "call",
+            "contracts": 2,
+            "premium": 29.92,
+            "cost_to_close": 32,
+            "profit": -2.08,
+            "pct_captured": -0.07,
+            "dte": 3,
+            "flags": [],
+            "opened": null
+          }
+        ],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 400,
+            "price": 8.92,
+            "avg_cost": 8.55,
+            "unrealized_pct": 4.32,
+            "streak": "green 3",
+            "assigned": null
+          },
+          {
+            "ticker": "BITU",
+            "shares": 211.54,
+            "price": 13.885,
+            "avg_cost": 15.23,
+            "unrealized_pct": -8.84,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "ASTS",
+            "shares": 100,
+            "price": 42,
+            "avg_cost": 48.19,
+            "unrealized_pct": -12.85,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "HOOD",
+            "shares": 122.29,
+            "price": 96.01,
+            "avg_cost": 110.66,
+            "unrealized_pct": -13.24,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "HUT",
+            "shares": 200.11,
+            "price": 67.0568,
+            "avg_cost": 78.39,
+            "unrealized_pct": -14.45,
+            "streak": "green 2",
+            "assigned": null
+          },
+          {
+            "ticker": "ENPH",
+            "shares": 107.29,
+            "price": 30.585,
+            "avg_cost": 36.5,
+            "unrealized_pct": -16.2,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 7.01,
+            "avg_cost": 9.65,
+            "unrealized_pct": -27.36,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "IREN",
+            "shares": 108.34,
+            "price": 27.01,
+            "avg_cost": 39.45,
+            "unrealized_pct": -31.53,
+            "streak": "green 2",
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 143.97,
+            "price": 8.08,
+            "avg_cost": 11.92,
+            "unrealized_pct": -32.2,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "CONL",
+            "shares": 200,
+            "price": 4.125,
+            "avg_cost": 6.12,
+            "unrealized_pct": -32.55,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "NFXL",
+            "shares": 106.48,
+            "price": 10.9998,
+            "avg_cost": 16.74,
+            "unrealized_pct": -34.28,
+            "streak": "red 3",
+            "assigned": null
+          },
+          {
+            "ticker": "SOFI",
+            "shares": 150.32,
+            "price": 16.345,
+            "avg_cost": 25.13,
+            "unrealized_pct": -34.95,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "PTON",
+            "shares": 100,
+            "price": 5.3201,
+            "avg_cost": 8.5,
+            "unrealized_pct": -37.41,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "UPST",
+            "shares": 102.46,
+            "price": 23.66,
+            "avg_cost": 41.54,
+            "unrealized_pct": -43.04,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "CRWV",
+            "shares": 130.49,
+            "price": 59.645,
+            "avg_cost": 112.59,
+            "unrealized_pct": -47.02,
+            "streak": "green 2",
+            "assigned": null
+          },
+          {
+            "ticker": "BULL",
+            "shares": 300,
+            "price": 5.615,
+            "avg_cost": 12.34,
+            "unrealized_pct": -54.51,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "TTD",
+            "shares": 105.78,
+            "price": 12.8,
+            "avg_cost": 38.55,
+            "unrealized_pct": -66.8,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "CWVX",
+            "shares": 267.11,
+            "price": 6.475,
+            "avg_cost": 20.68,
+            "unrealized_pct": -68.69,
+            "streak": "green 2",
+            "assigned": null
+          }
+        ]
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 200,
+            "price": 8.915,
+            "avg_cost": 8.86,
+            "unrealized_pct": 0.62,
+            "streak": "green 3",
+            "assigned": null
+          },
+          {
+            "ticker": "ORCU",
+            "shares": 200,
+            "price": 5.8701,
+            "avg_cost": 7.11,
+            "unrealized_pct": -17.44,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 7.0184,
+            "avg_cost": 9.5,
+            "unrealized_pct": -26.09,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "NBIG",
+            "shares": 100,
+            "price": 8.69,
+            "avg_cost": 11.8,
+            "unrealized_pct": -26.36,
+            "streak": "green 1",
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 200,
+            "price": 8.075,
+            "avg_cost": 11.41,
+            "unrealized_pct": -29.23,
+            "streak": "green 1",
+            "assigned": null
+          }
+        ]
+      },
+      "market": {
+        "qqq_pct": 1.3,
+        "sp500_pct": 0.5,
+        "dow_pct": null,
+        "nasdaq_pct": 1.1,
+        "drivers": "oil eased (WTI ~$101) as Saudi officials headed to Tehran talks; chips/AI names bounced a third straight day (Broadcom $63B Anthropic financing); Fed two-day meeting began, hold expected Wed; MSFT/GOOGL earnings Wed evening."
+      },
+      "news": [
+        "HOOD: Q3 after today's close; consensus ~$0.56 EPS, ~$1.44B revenue.",
+        "ENPH: Q3 after today's close.",
+        "CRWV/neoclouds sharply higher today on the chip/AI bounce."
+      ]
+    },
+    "2145": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "BITU",
+            "expiry": "2026-11-20",
+            "strike": 24.0,
+            "type": "call",
+            "contracts": 1,
+            "premium": 44.96,
+            "cost_to_close": 1,
+            "profit": 43.96,
+            "pct_captured": 0.98,
+            "dte": 24,
+            "flags": [],
+            "opened": null
+          },
+          {
+            "underlying": "NOK",
+            "expiry": "2026-10-30",
+            "strike": 9.0,
+            "type": "call",
+            "contracts": 2,
+            "premium": 29.92,
+            "cost_to_close": 28,
+            "profit": 1.92,
+            "pct_captured": 0.06,
+            "dte": 3,
+            "flags": [],
+            "opened": null
+          }
+        ],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 400,
+            "price": 8.895,
+            "avg_cost": 8.55,
+            "unrealized_pct": 4.03,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "BITU",
+            "shares": 211.54,
+            "price": 13.955,
+            "avg_cost": 15.23,
+            "unrealized_pct": -8.38,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "ASTS",
+            "shares": 100,
+            "price": 41.96,
+            "avg_cost": 48.19,
+            "unrealized_pct": -12.93,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "HUT",
+            "shares": 200.11,
+            "price": 67.33,
+            "avg_cost": 78.39,
+            "unrealized_pct": -14.11,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "HOOD",
+            "shares": 122.29,
+            "price": 94.56,
+            "avg_cost": 110.66,
+            "unrealized_pct": -14.55,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "ENPH",
+            "shares": 107.29,
+            "price": 29.725,
+            "avg_cost": 36.5,
+            "unrealized_pct": -18.56,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 7.08,
+            "avg_cost": 9.65,
+            "unrealized_pct": -26.64,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "IREN",
+            "shares": 108.34,
+            "price": 27.43,
+            "avg_cost": 39.45,
+            "unrealized_pct": -30.47,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 143.97,
+            "price": 8.185,
+            "avg_cost": 11.92,
+            "unrealized_pct": -31.32,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "CONL",
+            "shares": 200,
+            "price": 4.134,
+            "avg_cost": 6.12,
+            "unrealized_pct": -32.4,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "NFXL",
+            "shares": 106.48,
+            "price": 10.96,
+            "avg_cost": 16.74,
+            "unrealized_pct": -34.52,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "SOFI",
+            "shares": 150.32,
+            "price": 16.395,
+            "avg_cost": 25.13,
+            "unrealized_pct": -34.75,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "PTON",
+            "shares": 100,
+            "price": 5.31,
+            "avg_cost": 8.5,
+            "unrealized_pct": -37.53,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "UPST",
+            "shares": 102.46,
+            "price": 23.71,
+            "avg_cost": 41.54,
+            "unrealized_pct": -42.92,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "CRWV",
+            "shares": 130.49,
+            "price": 59.55,
+            "avg_cost": 112.59,
+            "unrealized_pct": -47.11,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "BULL",
+            "shares": 300,
+            "price": 5.565,
+            "avg_cost": 12.34,
+            "unrealized_pct": -54.91,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "TTD",
+            "shares": 105.78,
+            "price": 12.701,
+            "avg_cost": 38.55,
+            "unrealized_pct": -67.05,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "CWVX",
+            "shares": 267.11,
+            "price": 6.425,
+            "avg_cost": 20.68,
+            "unrealized_pct": -68.93,
+            "streak": null,
+            "assigned": null
+          }
+        ]
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 200,
+            "price": 8.895,
+            "avg_cost": 8.86,
+            "unrealized_pct": 0.39,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "ORCU",
+            "shares": 200,
+            "price": 5.78,
+            "avg_cost": 7.11,
+            "unrealized_pct": -18.71,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 7.08,
+            "avg_cost": 9.5,
+            "unrealized_pct": -25.44,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "NBIG",
+            "shares": 100,
+            "price": 8.7134,
+            "avg_cost": 11.8,
+            "unrealized_pct": -26.16,
+            "streak": null,
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 200,
+            "price": 8.185,
+            "avg_cost": 11.41,
+            "unrealized_pct": -28.26,
+            "streak": null,
+            "assigned": null
+          }
+        ]
+      },
+      "market": null,
+      "news": []
+    }
+  },
+  "gaps": [
+    {
+      "run": "2145",
+      "issue": "undated holdings snapshot assumed 2145 run"
+    },
+    {
+      "run": "2145",
+      "issue": "streaks missing (no run log)"
+    },
+    {
+      "run": "2145",
+      "issue": "streaks missing for individual (NOK, BITU, ASTS, HUT, HOOD, ENPH, MARA, IREN, CLSK, CONL, NFXL, SOFI, PTON, UPST, CRWV, BULL, TTD, CWVX)"
+    },
+    {
+      "run": "2145",
+      "issue": "streaks missing for roth (NOK, ORCU, MARA, NBIG, CLSK)"
+    },
+    {
+      "run": "2145",
+      "issue": "market missing"
+    },
+    {
+      "run": "2145",
+      "issue": "news missing"
+    }
+  ],
+  "notes": [
+    "Premium enrichment (Dec 2): NOK Oct 30 $9 call premium $29.92 from the Oct 28-dated sell-to-open (2 x $0.15); the Oct 27 3:30 PM run log records the position as opened Oct 27 (trade date; posted Oct 28)."
+  ]
+}

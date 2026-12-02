@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Options Alerts Archive</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0 auto; max-width: 960px; padding: 16px; color: #1a1a1a; line-height: 1.45; }
+  h1 { font-size: 1.5em; margin: 0 0 4px; }
+  header p { margin: 0 0 16px; color: #555; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .controls label { font-weight: 600; }
+  input[type="date"] { font: inherit; padding: 4px 6px; }
+  button { font: inherit; padding: 4px 10px; cursor: pointer; }
+  #status { color: #555; }
+  #available { margin-bottom: 16px; font-size: 0.9em; color: #555; }
+  #available button { font-size: 0.85em; padding: 2px 7px; margin: 2px; }
+  #available button.current { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+  h2 { border-bottom: 2px solid #1a1a1a; padding-bottom: 4px; margin-top: 28px; }
+  h3 { margin: 20px 0 6px; }
+  h4 { margin: 14px 0 4px; color: #333; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+  th, td { border: 1px solid #ccc; padding: 5px 8px; text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #f0f0f0; }
+  .pos { color: #0a7a2f; font-weight: 600; }
+  .neg { color: #b00020; font-weight: 600; }
+  .green { color: #0a7a2f; }
+  .red { color: #b00020; }
+  .note { color: #555; font-style: italic; }
+  .flag { background: #fff3cd; border: 1px solid #e6c200; border-radius: 3px; padding: 0 4px; font-size: 0.85em; }
+  ul { margin: 6px 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .market-line { font-size: 1.05em; margin: 6px 0; }
+  .market-line b { margin-right: 10px; }
+  .gaps { background: #fff8e1; border: 1px solid #e6c200; padding: 10px 14px; margin-top: 20px; }
+  .gaps h3 { margin-top: 0; }
+  footer { margin-top: 32px; padding-top: 12px; border-top: 1px solid #ccc; font-size: 0.85em; color: #777; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Options Alerts Archive</h1>
+  <p>Daily record of the weekday options profit alerts + market briefs (Robinhood individual &amp; Roth IRA accounts). One JSON file per day; pick a date to see that day's two runs.</p>
+</header>
+
+<div class="controls">
+  <label for="date">Date:</label>
+  <input type="date" id="date" min="2026-10-13" max="2026-12-01" value="2026-12-01">
+  <button id="prev" type="button">&larr; Prev day</button>
+  <button id="next" type="button">Next day &rarr;</button>
+  <span id="status"></span>
+</div>
+<div id="available"></div>
+<main id="content"></main>
+
+<footer>
+  Data is the user's public portfolio history, captured from the twice-daily alerts. Nothing here is investment advice. Runs are labelled by their time: 3:30 PM and 9:45 PM for past days; 7:30 PM only from Dec 2, 2026.
+</footer>
+
+<script>
+"use strict";
+
+// Dates with a data file (weekdays Oct 13 – Dec 1, 2026). New days are added as data/YYYY-MM-DD.json files appear.
+var AVAILABLE = ["2026-10-13", "2026-10-14", "2026-10-15", "2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-23", "2026-10-26", "2026-10-27", "2026-10-28", "2026-10-29", "2026-10-30", "2026-11-02", "2026-11-03", "2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12", "2026-11-13", "2026-11-16", "2026-11-17", "2026-11-18", "2026-11-19", "2026-11-20", "2026-11-23", "2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-01"];
+var RUN_LABELS = { "1530": "3:30 PM", "2145": "9:45 PM", "1930": "7:30 PM" };
+
+var dateInput = document.getElementById("date");
+var statusEl = document.getElementById("status");
+var contentEl = document.getElementById("content");
+var availableEl = document.getElementById("available");
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+function fmtMoney(v) {
+  if (v == null || isNaN(v)) return "&ndash;";
+  var sign = v < 0 ? "&minus;$" : "$";
+  return sign + Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function fmtSignedMoney(v) {
+  if (v == null || isNaN(v)) return "&ndash;";
+  var cls = v > 0 ? "pos" : (v < 0 ? "neg" : "");
+  var sign = v > 0 ? "+$" : (v < 0 ? "&minus;$" : "$");
+  return '<span class="' + cls + '">' + sign + Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "</span>";
+}
+
+// pct_captured in the files is a ratio (profit / premium): 0.48 means 48% captured.
+function fmtCaptured(ratio) {
+  if (ratio == null || isNaN(ratio)) return "&ndash;";
+  var pct = Math.round(ratio * 100);
+  var cls = pct > 0 ? "pos" : (pct < 0 ? "neg" : "");
+  return '<span class="' + cls + '">' + pct + "%</span>";
+}
+
+// unrealized_pct in the files is already a percent (e.g. -16.96).
+function fmtPct(v) {
+  if (v == null || isNaN(v)) return "&ndash;";
+  var cls = v > 0 ? "pos" : (v < 0 ? "neg" : "");
+  return '<span class="' + cls + '">' + v.toFixed(2) + "%</span>";
+}
+
+function fmtNum(v, digits) {
+  if (v == null || isNaN(v)) return "&ndash;";
+  return Number(v).toLocaleString("en-US", { minimumFractionDigits: 0, maximumFractionDigits: digits == null ? 3 : digits });
+}
+
+function fmtPrice(v) {
+  if (v == null || isNaN(v)) return "&ndash;";
+  return "$" + fmtNum(v, 3);
+}
+
+function fmtDateShort(iso) {
+  if (!iso) return "&ndash;";
+  var parts = iso.split("-");
+  if (parts.length !== 3) return esc(iso);
+  var months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  return months[parseInt(parts[1], 10) - 1] + " " + parseInt(parts[2], 10) + ", " + parts[0];
+}
+
+function runLabel(key) {
+  if (RUN_LABELS[key]) return RUN_LABELS[key];
+  var h = parseInt(key.slice(0, 2), 10), m = key.slice(2);
+  var ampm = h >= 12 ? "PM" : "AM";
+  var h12 = h % 12; if (h12 === 0) h12 = 12;
+  return h12 + ":" + m + " " + ampm;
+}
+
+function renderShorts(list) {
+  if (!list || list.length === 0) {
+    return '<p class="note">No open short options in this account.</p>';
+  }
+  var rows = list.map(function (s) {
+    var flags = (s.flags || []).map(function (f) { return '<span class="flag">' + esc(f) + "</span>"; }).join(" ");
+    return "<tr><td>" + esc(s.underlying) + "</td><td>" + fmtDateShort(s.expiry) + "</td><td>" +
+      fmtNum(s.strike, 2) + "</td><td>" + esc(s.type) + "</td><td>" + fmtNum(s.contracts, 0) + "</td><td>" +
+      fmtMoney(s.premium) + "</td><td>" + fmtMoney(s.cost_to_close) + "</td><td>" +
+      fmtSignedMoney(s.profit) + "</td><td>" + fmtCaptured(s.pct_captured) + "</td><td>" +
+      (s.dte == null ? "&ndash;" : esc(s.dte)) + "</td><td>" + (flags || "&ndash;") + "</td></tr>";
+  }).join("");
+  return '<div class="table-wrap"><table><thead><tr><th>Underlying</th><th>Expiry</th><th>Strike</th><th>Type</th><th>Contracts</th><th>Premium</th><th>Cost to close</th><th>Profit</th><th>% captured</th><th>DTE</th><th>Flags</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
+}
+
+function renderWatchlist(list) {
+  if (!list || list.length === 0) {
+    return '<p class="note">No 100+ share positions recorded for this account in this run.</p>';
+  }
+  var rows = list.map(function (w) {
+    var streak = w.streak ? esc(w.streak) : "&ndash;";
+    var streakCls = w.streak && w.streak.indexOf("green") === 0 ? "green" : (w.streak && w.streak.indexOf("red") === 0 ? "red" : "");
+    var assigned = w.assigned ? "assigned " + fmtDateShort(w.assigned) : "&ndash;";
+    return "<tr><td>" + esc(w.ticker) + "</td><td>" + fmtNum(w.shares, 2) + "</td><td>" +
+      fmtPrice(w.price) + "</td><td>" + fmtPrice(w.avg_cost) + "</td><td>" + fmtPct(w.unrealized_pct) +
+      '</td><td class="' + streakCls + '">' + streak + "</td><td>" + assigned + "</td></tr>";
+  }).join("");
+  return '<div class="table-wrap"><table><thead><tr><th>Ticker</th><th>Shares</th><th>Price</th><th>Avg cost</th><th>Unrealized</th><th>Streak</th><th>Assigned</th></tr></thead><tbody>' + rows + "</tbody></table></div>";
+}
+
+function renderAccount(title, acc) {
+  var html = "<h4>" + esc(title) + "</h4>";
+  html += "<h4>Open short options</h4>";
+  html += renderShorts(acc ? acc.open_shorts : null);
+  html += "<h4>100+ shares</h4>";
+  html += renderWatchlist(acc ? acc.watchlist : null);
+  return html;
+}
+
+function renderMarket(market) {
+  if (!market) return '<p class="note">Market brief not available for this run.</p>';
+  function idx(label, v) {
+    if (v == null || isNaN(v)) return "<b>" + label + ": &ndash;</b>";
+    var cls = v > 0 ? "pos" : (v < 0 ? "neg" : "");
+    var sign = v > 0 ? "+" : "";
+    return '<b class="' + cls + '">' + label + ": " + sign + Number(v).toFixed(2) + "%</b>";
+  }
+  var html = '<p class="market-line">' + idx("QQQ", market.qqq_pct) + idx("S&amp;P 500", market.sp500_pct) +
+    idx("Dow", market.dow_pct) + idx("Nasdaq", market.nasdaq_pct) + "</p>";
+  if (market.drivers) html += "<p>" + esc(market.drivers) + "</p>";
+  return html;
+}
+
+function renderNews(news) {
+  if (!news || news.length === 0) return '<p class="note">No major news recorded for this run.</p>';
+  return "<ul>" + news.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>";
+}
+
+function renderGaps(gaps, notes) {
+  var hasGaps = gaps && gaps.length > 0;
+  var hasNotes = notes && notes.length > 0;
+  if (!hasGaps && !hasNotes) return '<div class="gaps"><h3>Gaps &amp; notes</h3><p class="note">No gaps recorded for this date.</p></div>';
+  var html = '<div class="gaps"><h3>Gaps &amp; notes</h3>';
+  if (hasGaps) {
+    html += "<ul>" + gaps.map(function (g) {
+      var run = g.run ? runLabel(g.run) + " run: " : "";
+      return "<li>" + esc(run + g.issue) + "</li>";
+    }).join("") + "</ul>";
+  }
+  if (hasNotes) {
+    html += "<ul>" + notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ul>";
+  }
+  return html + "</div>";
+}
+
+function renderNoData(date) {
+  statusEl.textContent = "No data for " + date + ".";
+  contentEl.innerHTML = "<h2>" + fmtDateShort(date) + "</h2>" +
+    "<p>No file for this date — weekends have no runs, and a few weekdays (Nov 4 and Nov 9, 2026) have no saved records. Pick one of the dates below.</p>";
+  markCurrent(date);
+}
+
+function markCurrent(date) {
+  var btns = availableEl.querySelectorAll("button");
+  btns.forEach(function (b) { b.classList.toggle("current", b.dataset.date === date); });
+}
+
+function renderDay(date, data) {
+  statusEl.textContent = "Showing " + date + ".";
+  var html = "<h2>" + fmtDateShort(date) + "</h2>";
+  var runs = data.runs || {};
+  var keys = Object.keys(runs);
+  if (keys.length === 0) {
+    html += '<p class="note">No runs recorded for this date.</p>';
+  }
+  keys.forEach(function (key) {
+    var run = runs[key] || {};
+    html += "<h3>" + esc(runLabel(key)) + " run</h3>";
+    html += renderAccount("Individual", run.individual);
+    html += renderAccount("Roth IRA", run.roth);
+    html += "<h4>Market</h4>" + renderMarket(run.market);
+    html += "<h4>On your stocks</h4>" + renderNews(run.news);
+  });
+  html += renderGaps(data.gaps, data.notes);
+  contentEl.innerHTML = html;
+  markCurrent(date);
+}
+
+function load(date) {
+  dateInput.value = date;
+  statusEl.textContent = "Loading " + date + "\u2026";
+  fetch("data/" + date + ".json")
+    .then(function (resp) {
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      return resp.json();
+    })
+    .then(function (data) { renderDay(date, data); })
+    .catch(function () { renderNoData(date); });
+}
+
+function step(dir) {
+  var cur = dateInput.value;
+  var i = AVAILABLE.indexOf(cur);
+  if (i === -1) {
+    // Not on an available date: jump to nearest available in that direction.
+    var cands = AVAILABLE.filter(function (d) { return dir > 0 ? d > cur : d < cur; });
+    if (cands.length) load(dir > 0 ? cands[0] : cands[cands.length - 1]);
+    return;
+  }
+  var j = i + dir;
+  if (j >= 0 && j < AVAILABLE.length) load(AVAILABLE[j]);
+}
+
+function renderAvailable() {
+  availableEl.innerHTML = "<strong>Dates with data:</strong> ";
+  AVAILABLE.forEach(function (d) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = d;
+    b.dataset.date = d;
+    b.addEventListener("click", function () { load(d); });
+    availableEl.appendChild(b);
+  });
+}
+
+dateInput.addEventListener("change", function () { load(dateInput.value); });
+document.getElementById("prev").addEventListener("click", function () { step(-1); });
+document.getElementById("next").addEventListener("click", function () { step(1); });
+
+renderAvailable();
+load(AVAILABLE[AVAILABLE.length - 1]);
+</script>
+</body>
+</html>

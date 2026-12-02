@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-12",
+  "runs": {
+    "1530": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-13",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 32.96,
+            "cost_to_close": 2,
+            "profit": 30.96,
+            "pct_captured": 0.94,
+            "dte": 1,
+            "flags": [
+              "75% rule \u2014 close candidate",
+              "$0.01 close candidate"
+            ],
+            "opened": "2026-11-05"
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 349.96,
+            "cost_to_close": 405,
+            "profit": -55.04,
+            "pct_captured": -0.16,
+            "dte": 8,
+            "flags": [],
+            "opened": "2026-11-05"
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": -0.4,
+        "sp500_pct": -0.1,
+        "dow_pct": null,
+        "nasdaq_pct": -0.2,
+        "drivers": "Wed rally faded, 10-yr ~5%, Nvidia leadership turmoil lifting other chipmakers, awaiting inflation data + Applied Materials earnings."
+      },
+      "news": [
+        "ASTS BofA target cut $80->$45 post-Q3",
+        "TTD Q3 revenue beat ($736M vs $651M cons.)",
+        "MARA Q3 rev -35% YoY, JPM target cut to $9 UW",
+        "NVDA leadership turmoil / Broadcom +5%."
+      ]
+    },
+    "2145": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-13",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 32.96,
+            "cost_to_close": 2.0,
+            "profit": 30.96,
+            "pct_captured": 0.94,
+            "dte": 1,
+            "flags": [
+              "75% rule \u2014 close candidate",
+              "$0.01 close candidate"
+            ],
+            "opened": "2026-11-05"
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 349.96,
+            "cost_to_close": 355.0,
+            "profit": -5.04,
+            "pct_captured": -0.01,
+            "dte": 8,
+            "flags": [],
+            "opened": "2026-11-05"
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": -0.32,
+        "sp500_pct": -0.35,
+        "dow_pct": -0.36,
+        "nasdaq_pct": -0.39,
+        "drivers": "Nvidia CEO Jensen Huang resigned effective immediately (NVDA \u22124.3%, as much as \u221214% intraday); 10-yr Treasury yield closed 5.10% (largest 2-day rise since Apr 2025); Brent +3.3% to $95.82; Q3 S&P earnings expected +31% (Bloomberg Intelligence via Barchart)."
+      },
+      "news": [
+        "NVDA resignation + CFO Colette Kress interim CEO, Q3 earnings Nov 17",
+        "CRWV Q3 Nov 10 (EPS \u2212$1.00, rev $3.66B), +24.7% Nov 11",
+        "TTD Q3 Nov 9, +15.5% that day",
+        "ASTS Q3 Nov 9 (EPS \u2212$0.44, rev $42.3M)",
+        "MARA Q3 Nov 9 (EPS \u2212$0.50, rev $164.2M)."
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "run": "1530",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "1530",
+      "issue": "no watchlist data for roth"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for roth"
+    }
+  ],
+  "notes": [
+    "Nov 12 1530 cost-to-close filled from run log: IREN $2/+$30.96 (75% + $0.01 flags), SOXL $405/-$55.04."
+  ]
+}

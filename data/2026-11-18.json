@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-18",
+  "runs": {
+    "1530": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-20",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 34.96,
+            "cost_to_close": 75,
+            "profit": -40.04,
+            "pct_captured": -1.15,
+            "dte": 2,
+            "flags": [],
+            "opened": "2026-11-16"
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 349.96,
+            "cost_to_close": 968,
+            "profit": -618.04,
+            "pct_captured": -1.77,
+            "dte": 2,
+            "flags": [],
+            "opened": "2026-11-05"
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": 0.2,
+        "sp500_pct": -0.2,
+        "dow_pct": -0.9,
+        "nasdaq_pct": 0.4,
+        "drivers": "Nvidia Q3 beat + raised outlook after Tuesday's selloff (S&P \u22121.03%, Dow \u22121.64%); FOMC Oct minutes due 2 PM ET."
+      },
+      "news": [
+        "Nvidia beat lifted neoclouds premarket (IREN ~+10%, CRWV ~+7%), then faded on interim CEO Kress's \"disciplined\" financing remarks",
+        "Apollo's Marc Rowan warned neocloud financing access could \"disappear\". CoreWeave reportedly seeking \u2265$4B investment-grade contract-backed borrowing."
+      ]
+    },
+    "2145": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-20",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 34.96,
+            "cost_to_close": 62,
+            "profit": -27.04,
+            "pct_captured": -0.77,
+            "dte": 2,
+            "flags": [],
+            "opened": "2026-11-16"
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 349.96,
+            "cost_to_close": 890,
+            "profit": -540.04,
+            "pct_captured": -1.54,
+            "dte": 2,
+            "flags": [],
+            "opened": "2026-11-05"
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": 0.39,
+        "sp500_pct": -0.23,
+        "dow_pct": -1.11,
+        "nasdaq_pct": 0.42,
+        "drivers": "Nvidia beat (rev $115.8B vs ~$109B, Q4 guide $130B) but fell 2.9% on leadership/SEC-probe worries; S&P 5th straight decline; energy -3.5%, consumer discretionary led +2.2%."
+      },
+      "news": [
+        "NVDA/HUT/IREN/CRWV post-earnings swing",
+        "ASTS -7.6% to $25.49 (near 52-wk low)",
+        "MARA BTIG reiterated Buy $27 on Nov 18",
+        "HOOD Goldman cut target to $115 (Nov 13)."
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "run": "1530",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "1530",
+      "issue": "no watchlist data for roth"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for roth"
+    }
+  ],
+  "notes": [
+    "Nov 18 cost-to-close filled from run logs: 1530 SOXL $968/-$618.04, IREN $75/-$40.04; 2145 SOXL $890/-$540.04, IREN $62/-$27.04 (bogus 75% flag removed - position was underwater, log states no flags)."
+  ]
+}

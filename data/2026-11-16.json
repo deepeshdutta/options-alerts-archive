@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-16",
+  "runs": {
+    "1530": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-20",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 34.96,
+            "cost_to_close": 61.0,
+            "profit": -26.04,
+            "pct_captured": -0.74,
+            "dte": 4,
+            "flags": [],
+            "opened": "2026-11-13"
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 349.96,
+            "cost_to_close": 950.0,
+            "profit": -600.04,
+            "pct_captured": -1.71,
+            "dte": 4,
+            "flags": [],
+            "opened": "2026-11-05"
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": -2.7,
+        "sp500_pct": -1.9,
+        "dow_pct": -1.4,
+        "nasdaq_pct": -2.4,
+        "drivers": "chip/AI selloff deepened \u2014 Nvidia leadership fallout (Huang resigned Nov 12; board not considering reinstatement), US chip-export curbs, Nvidia earnings Tue after close; Bitcoin slid to ~$62k Sun, ~$65k Mon; 10-yr yield ~5.13-5.15%; Fed Chair Warsh spoke at noon; Anthropic IPO pricing Wed."
+      },
+      "news": []
+    },
+    "2145": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-20",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 34.96,
+            "cost_to_close": 52,
+            "profit": -17.04,
+            "pct_captured": -0.49,
+            "dte": 4,
+            "flags": [],
+            "opened": "2026-11-16"
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 349.96,
+            "cost_to_close": 980,
+            "profit": -630.04,
+            "pct_captured": -1.8,
+            "dte": 4,
+            "flags": [],
+            "opened": "2026-11-05"
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": -2.67,
+        "sp500_pct": -1.92,
+        "dow_pct": -1.41,
+        "nasdaq_pct": -2.49,
+        "drivers": null
+      },
+      "news": [
+        "NVDA CEO Jensen Huang resigned",
+        "Q3 earnings Tue Nov 17 after close, first under interim CEO Colette Kress, options pricing ~7-10% move",
+        "NVDA -4% today, -27% past month. MSFT global M365 outage (Outlook/Teams/Copilot) fully restored",
+        "network-upgrade cause, no malicious activity. CRWV -6.1% today despite Q3 beat / ~$133B backlog. ASTS -12.3% today after Nov 9 Q3 print."
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "run": "1530",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "1530",
+      "issue": "no watchlist data for roth"
+    },
+    {
+      "run": "1530",
+      "issue": "news missing"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for roth"
+    }
+  ],
+  "notes": [
+    "Nov 16 2145 cost-to-close filled from run log: SOXL $980/-$630.04, IREN (rolled) $52/-$17.04."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-11",
+  "runs": {
+    "1530": {
+      "individual": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": null,
+      "news": []
+    },
+    "2145": {
+      "individual": {
+        "open_shorts": [
+          {
+            "underlying": "IREN",
+            "expiry": "2026-11-13",
+            "strike": 15.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 33.0,
+            "cost_to_close": 2,
+            "profit": 30.96,
+            "pct_captured": 0.94,
+            "dte": 2,
+            "flags": [
+              "75% rule \u2014 close candidate",
+              "$0.01 close candidate"
+            ],
+            "opened": null
+          },
+          {
+            "underlying": "SOXL",
+            "expiry": "2026-11-20",
+            "strike": 57.0,
+            "type": "put",
+            "contracts": 1,
+            "premium": 350.0,
+            "cost_to_close": 308,
+            "profit": 41.96,
+            "pct_captured": 0.12,
+            "dte": 9,
+            "flags": [],
+            "opened": null
+          }
+        ],
+        "watchlist": []
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": []
+      },
+      "market": {
+        "qqq_pct": 2.31,
+        "sp500_pct": 1.31,
+        "dow_pct": 0.49,
+        "nasdaq_pct": 1.6,
+        "drivers": "chip/AI rally after CoreWeave Q3 beat + raised guidance; SMH +4.82%, Micron +11.89%; bond market closed for Veterans Day; VIX fell >10% to ~17.49."
+      },
+      "news": [
+        "CRWV +24.7% to $60.77 on Q3 beat (rev $3.66B, +168% YoY; backlog $132.5B; FY26 guidance raised to $13.0-13.3B); ~-6% after hours.",
+        "ASTS +8.7% to $36.62 after Q3 report Nov 9 (EPS -$0.44 vs -$0.45 est, rev $42.3M); 45-satellite target moved to mid-2027.",
+        "TTD +3.6% today (~+24% over 5 sessions) after Q3 results Nov 9 (rev $736M, ~flat YoY).",
+        "IREN +5.6% to $20.84 after two down days; NBIS (behind NBIG) reports earnings Thu Nov 12."
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "run": "1530",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "1530",
+      "issue": "no watchlist data for roth"
+    },
+    {
+      "run": "1530",
+      "issue": "market missing"
+    },
+    {
+      "run": "1530",
+      "issue": "news missing"
+    },
+    {
+      "run": "1530",
+      "issue": "no sources found for run"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for individual"
+    },
+    {
+      "run": "2145",
+      "issue": "no watchlist data for roth"
+    }
+  ],
+  "notes": [
+    "Nov 11 2145 cost-to-close filled from run log: SOXL $308/+$41.96, IREN $2/+$30.96 with 75% + $0.01 flags."
+  ]
+}
