@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-03",
+  "runs": {
+    "1930": {
+      "individual": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 400.97,
+            "price": 8.235,
+            "avg_cost": 8.55,
+            "unrealized_pct": -3.68,
+            "streak": "green 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "SOXL",
+            "shares": 160,
+            "price": 47.685,
+            "avg_cost": 50.58,
+            "unrealized_pct": -5.72,
+            "streak": "green 1 day",
+            "assigned": "2026-11-21"
+          },
+          {
+            "ticker": "HUT",
+            "shares": 200.81,
+            "price": 64.24,
+            "avg_cost": 78.33,
+            "unrealized_pct": -17.99,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "PTON",
+            "shares": 100,
+            "price": 5.8,
+            "avg_cost": 8.5,
+            "unrealized_pct": -31.76,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "HOOD",
+            "shares": 126.04,
+            "price": 73.23,
+            "avg_cost": 109.42,
+            "unrealized_pct": -33.07,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "ASTS",
+            "shares": 100,
+            "price": 30.36,
+            "avg_cost": 48.19,
+            "unrealized_pct": -37.0,
+            "streak": "green 5 days",
+            "assigned": null
+          },
+          {
+            "ticker": "ENPH",
+            "shares": 109.33,
+            "price": 22.81,
+            "avg_cost": 36.28,
+            "unrealized_pct": -37.13,
+            "streak": "green 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 5.815,
+            "avg_cost": 9.65,
+            "unrealized_pct": -39.74,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "IREN",
+            "shares": 210.78,
+            "price": 16.295,
+            "avg_cost": 27.4,
+            "unrealized_pct": -40.53,
+            "streak": "green 5 days",
+            "assigned": "2026-11-21"
+          },
+          {
+            "ticker": "NFXL",
+            "shares": 106.48,
+            "price": 9.82,
+            "avg_cost": 16.74,
+            "unrealized_pct": -41.34,
+            "streak": "red 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "SOFI",
+            "shares": 152.07,
+            "price": 13.485,
+            "avg_cost": 25.01,
+            "unrealized_pct": -46.08,
+            "streak": "red 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CRWV",
+            "shares": 130.49,
+            "price": 54.61,
+            "avg_cost": 112.59,
+            "unrealized_pct": -51.5,
+            "streak": "green 5 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 143.97,
+            "price": 5.61,
+            "avg_cost": 11.92,
+            "unrealized_pct": -52.94,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "UPST",
+            "shares": 102.46,
+            "price": 16.865,
+            "avg_cost": 41.54,
+            "unrealized_pct": -59.4,
+            "streak": "red 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "TTD",
+            "shares": 109.45,
+            "price": 14.77,
+            "avg_cost": 37.73,
+            "unrealized_pct": -60.85,
+            "streak": "green 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "BITU",
+            "shares": 211.76,
+            "price": 5.5585,
+            "avg_cost": 15.23,
+            "unrealized_pct": -63.5,
+            "streak": "red 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "BULL",
+            "shares": 300,
+            "price": 4.1,
+            "avg_cost": 12.34,
+            "unrealized_pct": -66.77,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "CONL",
+            "shares": 200,
+            "price": 1.3792,
+            "avg_cost": 6.12,
+            "unrealized_pct": -77.46,
+            "streak": "red 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CWVX",
+            "shares": 267.11,
+            "price": 4.33,
+            "avg_cost": 20.68,
+            "unrealized_pct": -79.06,
+            "streak": "green 5 days",
+            "assigned": null
+          }
+        ]
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 200,
+            "price": 8.235,
+            "avg_cost": 8.86,
+            "unrealized_pct": -7.05,
+            "streak": "green 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 5.815,
+            "avg_cost": 9.5,
+            "unrealized_pct": -38.79,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "ORCU",
+            "shares": 270,
+            "price": 3.605,
+            "avg_cost": 6.57,
+            "unrealized_pct": -45.13,
+            "streak": "green 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 200,
+            "price": 5.61,
+            "avg_cost": 11.41,
+            "unrealized_pct": -50.83,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "NBIG",
+            "shares": 100,
+            "price": 2.915,
+            "avg_cost": 11.8,
+            "unrealized_pct": -75.3,
+            "streak": "green 1 day",
+            "assigned": null
+          }
+        ]
+      },
+      "market": {
+        "qqq_pct": 0.9,
+        "sp500_pct": 0.06,
+        "dow_pct": -0.2,
+        "nasdaq_pct": 0.34,
+        "drivers": "Bitcoin plunged ~10-14% to below $51,000, a 2-year low, after the NSA and Big Tech (Apple, Amazon, Anthropic, Microsoft, Google, Oracle, OpenAI, Cloudflare) jointly warned AI can break current encryption - crypto-linked names sank while cybersecurity and quantum stocks surged; Salesforce fell ~10% on weak guidance, ending the Dow's 7-session win streak; chipmakers bounced back as Goldman upgraded Micron; jobless claims fell to a 58-year low of 181,000 ahead of Friday's November payrolls report."
+      },
+      "news": [
+        "Bitcoin crashed to below $51,000, a 2-year low, after the NSA and Big Tech warned AI advances threaten current encryption - crypto-linked holdings fell hard: BITU -24%, CONL -20%, MARA -9%, HOOD -3%",
+        "Semis bounced back: SOXL +13% and CRWV +5% as chipmakers recovered from the recent rout, helped by Goldman's Micron upgrade; IREN rose a fifth straight day",
+        "Nvidia's Jensen Huang testified before the Senate Banking Committee over alleged chip smuggling to China; NVDA slipped ~1-3%, while Salesforce sank ~10% on weak guidance"
+      ]
+    }
+  },
+  "gaps": [
+    "PTON Dec 3 close direction split across sources (Finnhub $5.805 down vs stockanalysis $5.90 up); used Plaid's $5.80, below Dec 2 close of $5.82, so red 1 day - essentially flat.",
+    "IREN, TTD and ENPH Dec 3 closes also split across vendors; direction taken from Finnhub plus Plaid's own price (IREN green 5 days, TTD green 1 day, ENPH green 1 day).",
+    "Wire services carried conflicting preliminary index closes; final AP closes used (S&P +0.06%, Dow -0.20%, Nasdaq +0.34%, Nasdaq 100 +0.89%)."
+  ],
+  "notes": [
+    "No open short options in either account - the Nov 20 puts (SOXL $57, IREN $15) were assigned Nov 21 and no new short options have been opened since.",
+    "Plaid holdings priced as of 2026-12-03 (today's close); streaks from Finnhub daily closes through Dec 3.",
+    "All watchlist positions underwater; no covered-call candidates - every name green 3+ days (IREN, CRWV, CWVX, ASTS) still trades below average cost.",
+    "Parent correction (Dec 3, 7:40 PM): BITU and CONL streaks corrected from red 1 day to red 2 days \u2014 both were already red 1 at the Dec 2 close and fell again Dec 3; the worker's Finnhub-based streaks undercounted them."
+  ]
+}
