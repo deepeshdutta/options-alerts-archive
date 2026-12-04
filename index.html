@@ -197,8 +197,9 @@ function renderGaps(gaps, notes) {
   var html = '<div class="gaps"><h3>Gaps &amp; notes</h3>';
   if (hasGaps) {
     html += "<ul>" + gaps.map(function (g) {
+      if (typeof g === "string") return "<li>" + esc(g) + "</li>";
       var run = g.run ? runLabel(g.run) + " run: " : "";
-      return "<li>" + esc(run + g.issue) + "</li>";
+      return "<li>" + esc(run + (g.issue || "")) + "</li>";
     }).join("") + "</ul>";
   }
   if (hasNotes) {
