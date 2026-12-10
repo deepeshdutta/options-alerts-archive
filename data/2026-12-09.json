@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-09",
+ "runs": {
+  "1930": {
+   "individual": {
+    "open_shorts": [],
+    "watchlist": [
+     {
+      "ticker": "NOK",
+      "shares": 400.97,
+      "price": 7.995,
+      "avg_cost": 8.55,
+      "unrealized_pct": -6.49,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "HUT",
+      "shares": 201.22,
+      "price": 62.5,
+      "avg_cost": 78.28,
+      "unrealized_pct": -20.16,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "SOXL",
+      "shares": 200,
+      "price": 36.24,
+      "avg_cost": 47.07,
+      "unrealized_pct": -23.0,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "HOOD",
+      "shares": 127.19,
+      "price": 74.38,
+      "avg_cost": 109.07,
+      "unrealized_pct": -31.8,
+      "streak": "green 3 days",
+      "assigned": null
+     },
+     {
+      "ticker": "PTON",
+      "shares": 100,
+      "price": 5.61,
+      "avg_cost": 8.5,
+      "unrealized_pct": -34.0,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "NFXL",
+      "shares": 106.48,
+      "price": 9.84,
+      "avg_cost": 16.74,
+      "unrealized_pct": -41.21,
+      "streak": "green 3 days",
+      "assigned": null
+     },
+     {
+      "ticker": "ENPH",
+      "shares": 109.71,
+      "price": 20.685,
+      "avg_cost": 36.22,
+      "unrealized_pct": -42.9,
+      "streak": "red 4 days",
+      "assigned": null
+     },
+     {
+      "ticker": "MARA",
+      "shares": 200,
+      "price": 5.505,
+      "avg_cost": 9.65,
+      "unrealized_pct": -42.96,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "ASTS",
+      "shares": 100,
+      "price": 26.93,
+      "avg_cost": 48.19,
+      "unrealized_pct": -44.12,
+      "streak": "red 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "SOFI",
+      "shares": 152.38,
+      "price": 13.32,
+      "avg_cost": 24.99,
+      "unrealized_pct": -46.69,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "IREN",
+      "shares": 212.52,
+      "price": 14.305,
+      "avg_cost": 27.29,
+      "unrealized_pct": -47.58,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "CLSK",
+      "shares": 143.97,
+      "price": 5.33,
+      "avg_cost": 11.92,
+      "unrealized_pct": -55.28,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "CRWV",
+      "shares": 130.49,
+      "price": 46.96,
+      "avg_cost": 112.59,
+      "unrealized_pct": -58.29,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "UPST",
+      "shares": 102.46,
+      "price": 17.265,
+      "avg_cost": 41.54,
+      "unrealized_pct": -58.44,
+      "streak": "red 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "TTD",
+      "shares": 109.97,
+      "price": 15.54,
+      "avg_cost": 37.63,
+      "unrealized_pct": -58.7,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "CONL",
+      "shares": 300,
+      "price": 1.6401,
+      "avg_cost": 4.49,
+      "unrealized_pct": -63.47,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "BITU",
+      "shares": 212.36,
+      "price": 5.02,
+      "avg_cost": 15.2,
+      "unrealized_pct": -66.97,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "BULL",
+      "shares": 300,
+      "price": 3.985,
+      "avg_cost": 12.34,
+      "unrealized_pct": -67.72,
+      "streak": "green 1 day",
+      "assigned": null
+     }
+    ]
+   },
+   "roth": {
+    "open_shorts": [],
+    "watchlist": [
+     {
+      "ticker": "NOK",
+      "shares": 200,
+      "price": 7.995,
+      "avg_cost": 8.86,
+      "unrealized_pct": -9.77,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "MARA",
+      "shares": 200,
+      "price": 5.505,
+      "avg_cost": 9.5,
+      "unrealized_pct": -42.03,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "CLSK",
+      "shares": 200,
+      "price": 5.33,
+      "avg_cost": 11.41,
+      "unrealized_pct": -53.29,
+      "streak": "green 1 day",
+      "assigned": null
+     },
+     {
+      "ticker": "ORCU",
+      "shares": 270,
+      "price": 3.015,
+      "avg_cost": 6.57,
+      "unrealized_pct": -54.09,
+      "streak": "green 2 days",
+      "assigned": null
+     },
+     {
+      "ticker": "NBIG",
+      "shares": 100,
+      "price": 2.15,
+      "avg_cost": 11.8,
+      "unrealized_pct": -81.78,
+      "streak": "green 1 day",
+      "assigned": null
+     }
+    ]
+   },
+   "market": {
+    "qqq_pct": 0.61,
+    "sp500_pct": 0.01,
+    "dow_pct": -0.01,
+    "nasdaq_pct": 0.16,
+    "drivers": "Fed hiked 25bp to 4.00%-4.25% (unanimous) and signalled two more hikes in 2027; stocks fell ~1.4% after the decision, then recovered to end essentially flat. Semiconductors led the rebound (Micron +11.1%, PHLX semis +3.3%) while software gave back Tuesday's gains (Microsoft -4.0%, Salesforce -4.7%, CrowdStrike -4.2%); VIX fell 5.0% to 20.73 and the 10-year yield eased to 4.94%. Small caps led (Russell 2000 +0.68%)."
+   },
+   "news": [
+    "Hut 8 jumped 9.0% to $62.49 after HC Wainwright initiated coverage at Buy with a $120 target; Bitcoin climbing back above $50,000 also lifted crypto miners.",
+    "MARA Holdings surged 16.6% to $5.52 as Bitcoin bounced above $50,000 (+7%); CleanSpark +12.7% and IREN +7.3% rode the same move. (Delphi Digital noted MARA sold ~47,200 BTC in the first nine months of 2026 vs ~11,600 mined.)",
+    "AST SpaceMobile fell 1.0% to $26.92 after Berenberg's 2027 space-sector outlook named it the most launch-exposed company, with most contracted launches relying on Blue Origin's New Glenn, which has yet to return to flight.",
+    "Semiconductors led the market: Micron rose 11.1% and the PHLX Semiconductor Index gained 3.3%; SOXL rose 10.9% to $36.24."
+   ]
+  }
+ },
+ "gaps": [
+  "No open short option positions in either account (sixth straight 7:30 PM run with none).",
+  "Plaid stamped most holdings' prices as of 2026-12-10 (UTC date) and PTON/UPST as of 2026-12-09; spot-checked closes (HUT $62.50 vs Finnhub $62.49, MARA $5.505 vs $5.52, ENPH $20.685 vs $20.68, ASTS $26.93 vs $26.92, UPST $17.265 vs $17.27) match Dec 9 closes, so they are treated as the Dec 9 close.",
+  "No option assignment events in the last 14 days of transactions in either account.",
+  "Streaks rebuilt from Dec 8 close streaks plus Dec 9 close direction; ENPH/ASTS/UPST/HUT/MARA directions verified against Finnhub closes, the rest cross-checked against the 3:00 PM run's intraday directions, which matched."
+ ],
+ "notes": [
+  "Crypto-linked names drove the watchlist: 15 of 18 individual lines green, only ENPH, ASTS and UPST red. HOOD and NFXL are on green 3-day streaks but still well below cost, so no covered-call candidates."
+ ]
+}
