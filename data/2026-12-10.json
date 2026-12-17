@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-10",
+  "gaps": [
+    "Plaid institution_price_as_of was null; prices verified against Finnhub Dec 10 closes (all within a few cents) and treated as Dec 10 closes.",
+    "SOXL Dec 24 $26 put opened today (Dec 10) but its opening sell has not yet posted to Plaid investment transactions, so premium received is unknown and profit/% captured cannot be computed; cost to close is $253.",
+    "No 3:00 PM run log exists for Dec 10; the 3:00 PM run's SOXL put sighting ($237 cost to close) is known only from the alignment synthesis, not from a run file.",
+    "Parent fix: news was written at top level; moved into runs.1930.news to match the archive schema (viewer reads it there)."
+  ],
+  "notes": [
+    "Broad selloff day: every watchlist name red except NFXL (green 4 days, still 41% below cost). No covered-call candidates (only NFXL green >=3 days and it is below cost). No option assignments in the last 14 days.",
+    "Roth IRA has no open short options.",
+    "Market: QQQ -3.23%, S&P 500 -2.91%, Dow -3.13%, Nasdaq -3.03%. Drivers: Nscale paused its $45B West Virginia data center for Anthropic and Nvidia's 10-Q warned neocloud partners face funding/construction delays; November CPI came in as expected but the Fed's hawkish dots cemented higher-for-longer; VIX jumped ~27% to ~26.25; semis led the rout."
+  ],
+  "runs": {
+    "1930": {
+      "individual": {
+        "open_shorts": [
+          {
+            "contracts": 1,
+            "cost_to_close": 253,
+            "dte": 14,
+            "expiry": "2026-12-24",
+            "flags": [],
+            "opened": null,
+            "pct_captured": null,
+            "premium": null,
+            "profit": null,
+            "strike": 26.0,
+            "type": "put",
+            "underlying": "SOXL"
+          }
+        ],
+        "watchlist": [
+          {
+            "assigned": null,
+            "avg_cost": 8.55,
+            "price": 7.5379,
+            "shares": 400.97,
+            "streak": "red 1 day",
+            "ticker": "NOK",
+            "unrealized_pct": -11.8
+          },
+          {
+            "assigned": null,
+            "avg_cost": 78.27,
+            "price": 59.23,
+            "shares": 201.32,
+            "streak": "red 1 day",
+            "ticker": "HUT",
+            "unrealized_pct": -24.3
+          },
+          {
+            "assigned": null,
+            "avg_cost": 47.07,
+            "price": 30.56,
+            "shares": 200.0,
+            "streak": "red 1 day",
+            "ticker": "SOXL",
+            "unrealized_pct": -35.1
+          },
+          {
+            "assigned": null,
+            "avg_cost": 8.5,
+            "price": 5.47,
+            "shares": 100.0,
+            "streak": "red 1 day",
+            "ticker": "PTON",
+            "unrealized_pct": -35.6
+          },
+          {
+            "assigned": null,
+            "avg_cost": 108.98,
+            "price": 69.22,
+            "shares": 127.47,
+            "streak": "red 1 day",
+            "ticker": "HOOD",
+            "unrealized_pct": -36.5
+          },
+          {
+            "assigned": null,
+            "avg_cost": 16.74,
+            "price": 9.84,
+            "shares": 106.48,
+            "streak": "green 4 days",
+            "ticker": "NFXL",
+            "unrealized_pct": -41.2
+          },
+          {
+            "assigned": null,
+            "avg_cost": 36.21,
+            "price": 19.71,
+            "shares": 109.81,
+            "streak": "red 5 days",
+            "ticker": "ENPH",
+            "unrealized_pct": -45.6
+          },
+          {
+            "assigned": null,
+            "avg_cost": 9.65,
+            "price": 5.07,
+            "shares": 200.0,
+            "streak": "red 1 day",
+            "ticker": "MARA",
+            "unrealized_pct": -47.5
+          },
+          {
+            "assigned": null,
+            "avg_cost": 48.19,
+            "price": 24.9,
+            "shares": 100.0,
+            "streak": "red 2 days",
+            "ticker": "ASTS",
+            "unrealized_pct": -48.3
+          },
+          {
+            "assigned": null,
+            "avg_cost": 24.98,
+            "price": 12.65,
+            "shares": 152.45,
+            "streak": "red 1 day",
+            "ticker": "SOFI",
+            "unrealized_pct": -49.4
+          },
+          {
+            "assigned": null,
+            "avg_cost": 27.26,
+            "price": 13.725,
+            "shares": 212.97,
+            "streak": "red 1 day",
+            "ticker": "IREN",
+            "unrealized_pct": -49.7
+          },
+          {
+            "assigned": null,
+            "avg_cost": 11.92,
+            "price": 5.12,
+            "shares": 143.97,
+            "streak": "red 1 day",
+            "ticker": "CLSK",
+            "unrealized_pct": -57.0
+          },
+          {
+            "assigned": null,
+            "avg_cost": 41.54,
+            "price": 16.42,
+            "shares": 102.46,
+            "streak": "red 2 days",
+            "ticker": "UPST",
+            "unrealized_pct": -60.5
+          },
+          {
+            "assigned": null,
+            "avg_cost": 112.59,
+            "price": 43.93,
+            "shares": 130.49,
+            "streak": "red 1 day",
+            "ticker": "CRWV",
+            "unrealized_pct": -61.0
+          },
+          {
+            "assigned": null,
+            "avg_cost": 37.6,
+            "price": 14.555,
+            "shares": 110.11,
+            "streak": "red 1 day",
+            "ticker": "TTD",
+            "unrealized_pct": -61.3
+          },
+          {
+            "assigned": null,
+            "avg_cost": 4.49,
+            "price": 1.435,
+            "shares": 300.0,
+            "streak": "red 1 day",
+            "ticker": "CONL",
+            "unrealized_pct": -68.0
+          },
+          {
+            "assigned": null,
+            "avg_cost": 12.34,
+            "price": 3.79,
+            "shares": 300.0,
+            "streak": "red 1 day",
+            "ticker": "BULL",
+            "unrealized_pct": -69.3
+          },
+          {
+            "assigned": null,
+            "avg_cost": 15.2,
+            "price": 4.44,
+            "shares": 212.36,
+            "streak": "red 1 day",
+            "ticker": "BITU",
+            "unrealized_pct": -70.8
+          }
+        ]
+      },
+      "market": {
+        "dow_pct": -3.13,
+        "drivers": "Nscale paused its $45B West Virginia data center for Anthropic and Nvidia's 10-Q warned neocloud partners face funding and construction delays, rattling the AI buildout; November CPI came in as expected but the Fed's hawkish dots cemented higher-for-longer; VIX jumped ~27% to ~26.25; semis led the rout (SOXL -15.2%, NVDA -5.5%, AMD -6.9%) while Broadcom rose ~2%.",
+        "nasdaq_pct": -3.03,
+        "qqq_pct": -3.23,
+        "sp500_pct": -2.91
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "assigned": null,
+            "avg_cost": 8.86,
+            "price": 7.5379,
+            "shares": 200.0,
+            "streak": "red 1 day",
+            "ticker": "NOK",
+            "unrealized_pct": -14.9
+          },
+          {
+            "assigned": null,
+            "avg_cost": 9.5,
+            "price": 5.07,
+            "shares": 200.0,
+            "streak": "red 1 day",
+            "ticker": "MARA",
+            "unrealized_pct": -46.6
+          },
+          {
+            "assigned": null,
+            "avg_cost": 11.41,
+            "price": 5.12,
+            "shares": 200.0,
+            "streak": "red 1 day",
+            "ticker": "CLSK",
+            "unrealized_pct": -55.1
+          },
+          {
+            "assigned": null,
+            "avg_cost": 6.57,
+            "price": 2.865,
+            "shares": 270.0,
+            "streak": "red 1 day",
+            "ticker": "ORCU",
+            "unrealized_pct": -56.4
+          },
+          {
+            "assigned": null,
+            "avg_cost": 11.8,
+            "price": 1.715,
+            "shares": 100.0,
+            "streak": "red 1 day",
+            "ticker": "NBIG",
+            "unrealized_pct": -85.5
+          }
+        ]
+      },
+      "news": [
+        "Nvidia's 10-Q warned its neocloud partners face delays raising capital and finishing data centers, and it may have to buy back unsold capacity; Nscale paused its $45B West Virginia data center for Anthropic \u2014 NVDA -5.5%, CRWV -6.4%, IREN -3.8%.",
+        "CoreWeave closed its $3B equity offering Dec 9 (net ~$2.96B) and says financing covers its backlog through 2027; Canaccord started coverage at Buy with an $80 target Dec 9.",
+        "BofA upgraded SoFi to Neutral on Dec 10.",
+        "Webull CEO Wang Anquan bought 200,000 BULL shares (~$778K at $3.89) on Dec 9, per a Form 4 filed the same day."
+      ]
+    }
+  }
+}
