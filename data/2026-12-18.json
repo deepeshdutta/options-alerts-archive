@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-18",
+  "runs": {
+    "1930": {
+      "individual": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "ticker": "SCHD",
+            "shares": 100.82,
+            "price": 34.19,
+            "avg_cost": 28.51,
+            "unrealized_pct": 19.92,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "NOK",
+            "shares": 400.97,
+            "price": 8.35,
+            "avg_cost": 8.55,
+            "unrealized_pct": -2.34,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "SOXL",
+            "shares": 200,
+            "price": 45.27,
+            "avg_cost": 47.07,
+            "unrealized_pct": -3.82,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "HUT",
+            "shares": 201.94,
+            "price": 63.91,
+            "avg_cost": 78.21,
+            "unrealized_pct": -18.28,
+            "streak": "green 4 days",
+            "assigned": null
+          },
+          {
+            "ticker": "PTON",
+            "shares": 100,
+            "price": 5.81,
+            "avg_cost": 8.5,
+            "unrealized_pct": -31.65,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "HOOD",
+            "shares": 129.24,
+            "price": 73.14,
+            "avg_cost": 108.42,
+            "unrealized_pct": -32.54,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "NFXL",
+            "shares": 106.48,
+            "price": 10.31,
+            "avg_cost": 16.74,
+            "unrealized_pct": -38.41,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "ENPH",
+            "shares": 110.39,
+            "price": 21.95,
+            "avg_cost": 36.13,
+            "unrealized_pct": -39.25,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "RGTI",
+            "shares": 100.42,
+            "price": 13.21,
+            "avg_cost": 21.78,
+            "unrealized_pct": -39.35,
+            "streak": "green 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "ASTS",
+            "shares": 100,
+            "price": 28.12,
+            "avg_cost": 48.19,
+            "unrealized_pct": -41.65,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "SOFI",
+            "shares": 152.93,
+            "price": 13.13,
+            "avg_cost": 24.94,
+            "unrealized_pct": -47.35,
+            "streak": "green 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "IREN",
+            "shares": 215.42,
+            "price": 14.18,
+            "avg_cost": 27.09,
+            "unrealized_pct": -47.66,
+            "streak": "green 4 days",
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 5.04,
+            "avg_cost": 9.65,
+            "unrealized_pct": -47.77,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CRWV",
+            "shares": 130.49,
+            "price": 55.51,
+            "avg_cost": 112.59,
+            "unrealized_pct": -50.7,
+            "streak": "green 4 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 143.97,
+            "price": 5.5,
+            "avg_cost": 11.92,
+            "unrealized_pct": -53.86,
+            "streak": "green 4 days",
+            "assigned": null
+          },
+          {
+            "ticker": "UPST",
+            "shares": 102.46,
+            "price": 17.97,
+            "avg_cost": 41.54,
+            "unrealized_pct": -56.74,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "TTD",
+            "shares": 110.93,
+            "price": 15.5,
+            "avg_cost": 37.43,
+            "unrealized_pct": -58.59,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CONL",
+            "shares": 550,
+            "price": 1.23,
+            "avg_cost": 2.99,
+            "unrealized_pct": -58.86,
+            "streak": "green 2 days",
+            "assigned": null
+          },
+          {
+            "ticker": "BULL",
+            "shares": 300,
+            "price": 4.0,
+            "avg_cost": 12.34,
+            "unrealized_pct": -67.59,
+            "streak": "red 1 day",
+            "assigned": null
+          },
+          {
+            "ticker": "BITU",
+            "shares": 212.36,
+            "price": 4.09,
+            "avg_cost": 15.2,
+            "unrealized_pct": -73.09,
+            "streak": "red 1 day",
+            "assigned": null
+          }
+        ]
+      },
+      "roth": {
+        "open_shorts": [],
+        "watchlist": [
+          {
+            "ticker": "NOK",
+            "shares": 200,
+            "price": 8.35,
+            "avg_cost": 8.86,
+            "unrealized_pct": -5.76,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "ORCU",
+            "shares": 270,
+            "price": 4.36,
+            "avg_cost": 6.57,
+            "unrealized_pct": -33.64,
+            "streak": "green 6 days",
+            "assigned": null
+          },
+          {
+            "ticker": "MARA",
+            "shares": 200,
+            "price": 5.04,
+            "avg_cost": 9.5,
+            "unrealized_pct": -46.95,
+            "streak": "green 3 days",
+            "assigned": null
+          },
+          {
+            "ticker": "CLSK",
+            "shares": 200,
+            "price": 5.5,
+            "avg_cost": 11.41,
+            "unrealized_pct": -51.8,
+            "streak": "green 4 days",
+            "assigned": null
+          },
+          {
+            "ticker": "NBIG",
+            "shares": 100,
+            "price": 2.31,
+            "avg_cost": 11.8,
+            "unrealized_pct": -80.42,
+            "streak": "green 4 days",
+            "assigned": null
+          }
+        ]
+      },
+      "market": {
+        "qqq_pct": 1.57,
+        "sp500_pct": 1.46,
+        "dow_pct": 1.23,
+        "nasdaq_pct": 1.92,
+        "drivers": "Third straight gain and all 11 S&P 500 sectors higher as the rally broadened beyond chips through quadruple witching and the index rebalance; Micron fell 6.22% after record results and capped chip gains, while final December consumer sentiment rose to 56.4."
+      },
+      "news": [
+        "Rigetti (RGTI) jumped 17.42% to $13.21 as quantum names rallied on post-quantum encryption demand, including reports JPMorgan is shifting to quantum encryption by July 2027.",
+        "CoreWeave (CRWV) rose 7.56% to $55.51 after closing a $4.3 billion investment-grade loan facility earlier in the week; it exits the Nasdaq-100 before the Dec 21 open.",
+        "AST SpaceMobile (ASTS) rose 8.32% to $28.12, extending gains after its FirstNet/AT&T public-safety handoff milestone.",
+        "Robinhood (HOOD) rose 0.98% to $73.14 after Thursday's 12.12% jump on its national trust bank application; 24 states sued the CFTC over prediction-market rules, a fresh regulatory risk for its event contracts."
+      ]
+    }
+  },
+  "gaps": [
+    "Plaid snapshot priced 2026-12-18 was an afternoon snapshot, not the close (e.g. SOXL $44.80 vs $45.27 close, HUT $62.05 vs $63.91, ASTS $26.57 vs $28.12); watchlist prices above are independently verified Dec 18 closes, share counts and cost basis are from Plaid."
+  ],
+  "notes": [
+    "No open short options in either account.",
+    "SOXL $26 put: sold to open Dec 11 for $2.22 ($222 premium, $0.02 fee) and bought to close Dec 18 for $0.40 ($40, $0.02 fee) per Plaid transactions \u2014 realized profit about $182 before any other fees; no longer open.",
+    "No option assignments in the last 14 days in either account.",
+    "Streaks carried forward from the corrected Dec 17 archive plus Dec 18 close direction; count-back from daily closes agreed for SCHD, SOXL, NOK and HUT."
+  ]
+}
